@@ -1,0 +1,20 @@
+MEMBERS:
+
+KHELIFI	Aomar
+KLIOUI Sifal
+IABBADENE ABDENBI
+BELKESSA Amine
+ZERAOUI Yani
+MABED Salim
+MAMERT Ines
+ROUAS Thilleli
+
+
+
+Implemantaion
+
+1- connecter vers https://colab.research.google.com
+2- creer une nouvelle notebook, et importer BELKESSA-Amine-Projet-EMD.ipynb
+3- importer les deux fichier olivetti
+4- executer les codes
+
